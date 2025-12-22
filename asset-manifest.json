@@ -1,13 +1,13 @@
 {
   "files": {
     "main.css": "/stock-app-frontend-only/static/css/main.653ca635.css",
-    "main.js": "/stock-app-frontend-only/static/js/main.73fc33f3.js",
+    "main.js": "/stock-app-frontend-only/static/js/main.c2628657.js",
     "index.html": "/stock-app-frontend-only/index.html",
     "main.653ca635.css.map": "/stock-app-frontend-only/static/css/main.653ca635.css.map",
-    "main.73fc33f3.js.map": "/stock-app-frontend-only/static/js/main.73fc33f3.js.map"
+    "main.c2628657.js.map": "/stock-app-frontend-only/static/js/main.c2628657.js.map"
   },
   "entrypoints": [
     "static/css/main.653ca635.css",
-    "static/js/main.73fc33f3.js"
+    "static/js/main.c2628657.js"
   ]
 }
