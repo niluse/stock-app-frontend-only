@@ -453,6 +453,9 @@ Potential features for future versions:
 - Email notifications
 - Advanced analytics and reports
 
+## Looking For The Backend?
+Checkout the full-stack repository here at https://github.com/niluse/stock-app-fs
+
 ---
 
 **Happy Stock Managing! 📦**
