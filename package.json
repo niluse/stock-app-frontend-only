@@ -2,7 +2,6 @@
   "name": "stock-app-frontend-only",
   "version": "1.0.0",
   "private": true,
-  "homepage": "https://niluse.github.io/stock-app-frontend-only/",
   "dependencies": {
     "@emotion/react": "^11.10.6",
     "@emotion/styled": "^11.10.6",

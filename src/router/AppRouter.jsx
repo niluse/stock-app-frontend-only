@@ -12,7 +12,7 @@ import PrivateRouter from "./PrivateRouter";
 
 const AppRouter = () => {
   return (
-    <Router basename="/stock-app-frontend-only">
+    <Router>
       <Routes>
         <Route path="/" element={<Login />} />
         <Route path="/stock" element={<PrivateRouter />}>
